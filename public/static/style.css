@@ -2063,3 +2063,266 @@ main .contact-header .label {
   font-size: 14.4px !important;
   font-style: italic;
 }
+/* =====================================================================
+   SCOPE CARDS: SINGLE-LINE SMALLER HEADINGS + CENTERED PARAGRAPHS
+   ===================================================================== */
+.activities .scope-matrix .scope-card {
+  align-items: center;
+  text-align: center;
+}
+
+.activities .scope-matrix .scope-card h3 {
+  font-size: clamp(17px, 1.35vw, 22px) !important;
+  line-height: 1.25;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.activities .scope-matrix .scope-card h3 br {
+  display: none;
+}
+
+.activities .scope-matrix .scope-card p {
+  text-align: center;
+}
+/* =====================================================================
+   SCOPE CARDS: UNIFORM SPACING BETWEEN ICON, HEADING, AND PARAGRAPH
+   ===================================================================== */
+.activities .scope-matrix .scope-card {
+  justify-content: flex-start;
+  align-items: center;
+  text-align: center;
+  padding: 36px 24px 32px;
+}
+
+.activities .scope-matrix .scope-card .scope-card-head {
+  margin-bottom: 24px;
+}
+
+.activities .scope-matrix .scope-card h3 {
+  font-size: clamp(17px, 1.35vw, 22px) !important;
+  line-height: 1.25;
+  white-space: nowrap;
+  text-align: center;
+  margin: 0 0 14px !important;
+}
+
+.activities .scope-matrix .scope-card h3 br {
+  display: none;
+}
+
+.activities .scope-matrix .scope-card p {
+  text-align: center;
+  line-height: 1.75;
+  margin: 0 !important;
+}
+/* =====================================================================
+   PRINCIPLES CARDS (#approach): FULL GOLD BORDER
+   ===================================================================== */
+.principles .principles-grid {
+  gap: clamp(16px, 2.2vw, 28px);
+}
+
+.principles .principle {
+  background: rgba(17, 16, 14, 0.7);
+  border: 1px solid rgba(190, 161, 107, 0.35);
+  border-top: 2px solid var(--gold);
+  padding: 36px 24px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition:
+    border-color 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+.principles .principle:hover {
+  border-color: var(--gold);
+  background: rgba(25, 23, 20, 0.95);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.28), 0 0 22px rgba(190, 161, 107, 0.1);
+  transform: translateY(-4px);
+}
+
+.principles .principle h3 {
+  font-size: clamp(20px, 1.8vw, 26px) !important;
+  margin: 0 0 14px !important;
+  text-align: center;
+}
+
+.principles .principle p {
+  text-align: center;
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* =====================================================================
+   1. INVERTED HEADING COLORS (GOLD FIRST -> WHITE SECOND)
+   Targets every h1 / h2 that contains an <em> tag
+   ===================================================================== */
+h1:has(em),
+h2:has(em),
+.section-heading h2:has(em),
+.activities-sidebar h2:has(em),
+.principles-heading h2:has(em),
+.contact-header h2:has(em),
+.split-image h2:has(em),
+.policy-hero h1:has(em) {
+  color: var(--gold-light) !important;
+}
+
+h1 em,
+h2 em,
+.section-heading h2 em,
+.activities-sidebar h2 em,
+.principles-heading h2 em,
+.contact-header h2 em,
+.split-image h2 em,
+.policy-hero h1 em {
+  color: var(--bone) !important;
+}
+
+/* =====================================================================
+   2. OUR FOCUS SECTION: 2-COLUMN x 2-ROW DESKTOP GRID
+   ===================================================================== */
+.activities .scope-matrix {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: clamp(20px, 2.4vw, 32px);
+}
+
+/* Reset the old 4-column staggered offsets and give uniform card sizing */
+.activities .scope-matrix .scope-card,
+.activities .scope-matrix .scope-card:nth-child(n) {
+  margin-top: 0;
+  min-height: 290px;
+  padding: 44px clamp(28px, 3vw, 48px);
+  justify-content: center;
+}
+
+@media (max-width: 650px) {
+  .activities .scope-matrix {
+    grid-template-columns: 1fr;
+  }
+  .activities .scope-matrix .scope-card,
+  .activities .scope-matrix .scope-card:nth-child(n) {
+    min-height: auto;
+    padding: 32px 20px;
+  }
+}
+
+/* =====================================================================
+   3. OUR APPROACH CARDS: MATCH OUR FOCUS CARD HEADINGS & SPACING
+   ===================================================================== */
+.principles .principle {
+  justify-content: flex-start;
+  padding: 36px 24px 32px;
+}
+
+.principles .principle .principle-icon {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 24px;
+}
+
+.principles .principle h3 {
+  font-size: clamp(17px, 1.35vw, 22px) !important;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: 0;
+  white-space: nowrap;
+  text-align: center;
+  text-transform: uppercase;
+  margin: 0 0 14px !important;
+}
+
+.principles .principle p {
+  text-align: center;
+  line-height: 1.75;
+  margin: 0 !important;
+}
+
+@media (max-width: 720px) {
+  .principles .principle h3 {
+    font-size: clamp(18px, 5vw, 22px) !important;
+  }
+}
+/* =====================================================================
+   HEADINGS WITHOUT <em>: GOLD
+   ===================================================================== */
+h1:not(:has(em)),
+h2:not(:has(em)) {
+  color: var(--gold-light) !important;
+}
+/* =====================================================================
+   ORIGIN BANNER: SYMMETRICAL TOP & BOTTOM PADDING + VERTICAL CENTERING
+   ===================================================================== */
+.section.origin-banner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: clamp(96px, 10vw, 160px) !important;
+  padding-bottom: clamp(96px, 10vw, 160px) !important;
+}
+
+.section.origin-banner .origin-banner__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.section.origin-banner .section-heading {
+  margin-bottom: 24px !important;
+}
+
+.section.origin-banner .origin-banner__text--single {
+  margin-bottom: 0 !important;
+}
+/* =====================================================================
+   ACTIVE NAVBAR LINK HIGHLIGHT (SCROLL SPY)
+   ===================================================================== */
+.mast .nav a {
+  position: relative;
+  padding-bottom: 6px;
+}
+
+.mast .nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: var(--gold-light);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.25s ease;
+}
+
+.mast .nav a.is-active {
+  color: var(--gold-light) !important;
+}
+
+.mast .nav a.is-active::after {
+  transform: scaleX(1);
+}
+
+/* Also highlight the Contact button when scrolled to #contact */
+.mast .top-contact.is-active {
+  background: rgba(190, 161, 107, 0.16);
+  border-color: var(--gold-light);
+  color: var(--bone);
+}
+
+@media (max-width: 720px) {
+  .mast .nav a {
+    padding-bottom: 13px;
+  }
+
+  .mast .nav a::after {
+    display: none;
+  }
+}
