@@ -12,19 +12,25 @@
 {% endblock %}
 
 {% block content %}
-  <header class="mast policy-mast">
-    <a aria-label="Simogro home" class="brand" href="{{ url_for('home') }}#top">
-      <span class="brand-fallback" style="display: flex">
-        <img
-          alt=""
-          src="{{ url_for('static', filename='assets/simogro-crest-preview.png') }}"
-        />
-        <strong class="brand-word">SIMOGRO</strong>
-        <small class="brand-sub">AD ASTRA PER ASPERA SILENTIO ET IMPETU</small>
-      </span>
-    </a>
+<header class="mast policy-mast">
+  <a aria-label="Simogro home" class="brand" href="{{ url_for('home') }}#top">
+    <span class="brand-fallback" style="display: flex">
+      <img
+        alt=""
+        src="{{ url_for('static', filename='assets/logo-primary.png') }}"
+      />
+    </span>
+  </a>
+  <div class="mast-right">
+    <nav aria-label="Primary navigation" class="nav">
+      <a href="{{ url_for('home') }}#company">The company</a>
+      <a href="{{ url_for('home') }}#scope">Our focus</a>
+      <a href="{{ url_for('home') }}#approach">Our approach</a>
+      <a href="{{ url_for('home') }}#governance">Governance</a>
+    </nav>
     <a class="top-contact" href="{{ url_for('home') }}">Back to home</a>
-  </header>
+  </div>
+</header>
 
   <main>
     <section
@@ -61,9 +67,7 @@
             >info@simogro.com</a>.
           </p>
           <div style="margin-top: 40px; display: flex; flex-wrap: wrap; gap: 16px;">
-            <a class="link-under" href="{{ url_for('home') }}">
-              Return to homepage
-            </a>
+            
           </div>
         </div>
       </div>
