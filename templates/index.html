@@ -112,9 +112,9 @@
             <div class="label label-line">The company</div>
             <h2>
               A CONSISTENT 
-              <br />
-              <em>MEASURED APPROACH.
-</em>
+              
+              MEASURED APPROACH.
+
             </h2>
           </div>
 
@@ -168,7 +168,7 @@ For us, continuity means maintaining a clear purpose while allowing time for tho
             <div class="label label-line">Our focus</div>
             <h2>
               Interests across
-              <em>disciplines.</em>
+              disciplines.
             </h2>
             <p class="small">
               Our interests span a diverse range of sectors and disciplines,
@@ -185,7 +185,6 @@ For us, continuity means maintaining a clear purpose while allowing time for tho
               </div>
               <h3>
                 Commercial
-                <br />
                 enterprise
               </h3>
               <p>
@@ -202,7 +201,6 @@ For us, continuity means maintaining a clear purpose while allowing time for tho
               </div>
               <h3>
                 Capital &amp;
-                <br />
                 participations
               </h3>
               <p>
@@ -219,7 +217,6 @@ For us, continuity means maintaining a clear purpose while allowing time for tho
               </div>
               <h3>
                 Technology
-                <br />
                 &amp; systems
               </h3>
               <p>
@@ -407,7 +404,7 @@ The content of this website does not constitute an offer or invitation to invest
           <div class="contact-header">
             <div class="label label-line">Contact Us</div>
             <h2>
-              Corporate <em>enquiries.</em>
+              Corporate enquiries.
             </h2>
           </div>
 
@@ -642,5 +639,48 @@ if (contactForm) {
     }
   });
 }
+
+/* Highlight active navbar link based on current scroll position */
+const navLinks = Array.from(
+  document.querySelectorAll('.mast .nav a[href^="#"], .mast .top-contact[href^="#"]')
+);
+
+const trackedSections = navLinks
+  .map((link) => {
+    const target = document.querySelector(link.getAttribute("href"));
+    return target ? { link, target } : null;
+  })
+  .filter(Boolean);
+
+function updateActiveNavLink() {
+  const scrollPosition = window.scrollY + 180; // Offset for fixed header height
+  let currentId = "";
+
+  // Highlight Contact if scrolled to the bottom of the page
+  if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40) {
+    const lastItem = trackedSections[trackedSections.length - 1];
+    if (lastItem) currentId = `#${lastItem.target.id}`;
+  } else {
+    for (const { target } of trackedSections) {
+      if (scrollPosition >= target.offsetTop) {
+        currentId = `#${target.id}`;
+      }
+    }
+  }
+
+  navLinks.forEach((link) => {
+    const isMatch = link.getAttribute("href") === currentId;
+    link.classList.toggle("is-active", isMatch);
+    if (isMatch) {
+      link.setAttribute("aria-current", "page");
+    } else {
+      link.removeAttribute("aria-current");
+    }
+  });
+}
+
+window.addEventListener("scroll", updateActiveNavLink, { passive: true });
+window.addEventListener("resize", updateActiveNavLink);
+updateActiveNavLink();
     </script>
 {% endblock %}
