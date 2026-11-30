@@ -1946,19 +1946,6 @@ main .contact-header .label {
   color: #ffffff !important;
 }
 
-/* Section headings: whole heading gold, including the part that was white */
-.section-heading h2,
-.section-heading h2 em,
-.activities-sidebar h2,
-.activities-sidebar h2 em,
-.principles-heading h2,
-.principles-heading h2 em,
-.contact-header h2,
-.contact-header h2 em,
-.split-image h2,
-.split-image h2 em {
-  color: var(--gold) !important;
-}
 /* =====================================================================
    POLICY PAGES: headings match the index section headings
    same size, all caps, gold, one line
@@ -2038,4 +2025,41 @@ main .contact-header .label {
     padding-top: 110px;
     padding-bottom: 110px;
   }
+}
+.footer-brand {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: stretch;
+  line-height: 1;
+}
+
+.footer-word {
+  font-size: 38px;
+  letter-spacing: 0.24em;
+  margin-right: -0.24em; /* trims trailing letter-spacing so the 'O' aligns cleanly with the right edge */
+}
+
+.footer-sub {
+  margin-top: 8px;
+  font: 400 7.5px/1.3 var(--sans);
+  letter-spacing: 0.14em;
+  color: var(--gold);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.footer-sub {
+  margin-top: 8px;
+  font: 400 8.5px/1.3 var(--sans);
+  letter-spacing: 0.19em;
+  margin-right: -0.19em; /* trims trailing letter-spacing on the right edge */
+  color: var(--gold);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+/* =====================================================================
+   GOVERNANCE NOTICE BOX (10% SMALLER + ITALIC)
+   ===================================================================== */
+.governance .notice {
+  font-size: 14.4px !important;
+  font-style: italic;
 }
