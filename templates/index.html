@@ -60,8 +60,11 @@
       </video>
       <div class="hero-wrap">
         <div class="hero-copy">
+           
+        
           
           <h1>
+             <br>
             LONG-TERM PERSPECTIVE.<br>
             <em>SUSTAINABLE STRATEGY.</em>
           </h1>
@@ -70,15 +73,14 @@
             enterprises,<br> with an emphasis on considered decisions and sustainable strategy
           </p>
           <br>
+          <br>
           <a class="link-under" href="#contact">
             Corporate enquiries <span aria-hidden="true">↗</span>
           </a>
         </div>
         <div class="hero-bottom">
           <span></span>
-          <a class="discover" href="#company">
-            Discover the company <span aria-hidden="true">↓</span>
-          </a>
+         
         </div>
       </div>
       <div aria-hidden="true" class="wave">
@@ -104,46 +106,39 @@
         </svg>
       </div>
     </section>
-      
       <!-- 01 / THE COMPANY (UPDATED LAYOUT) -->
       <section class="section" id="company">
-        <div class="wrap">
-          <div class="section-heading">
-            <div class="label label-line">The company</div>
-            <h2>
-              A CONSISTENT 
-              
-              MEASURED APPROACH.
+  <div class="wrap company-grid split-media-grid split-media--left">
+    <figure class="media media--company media--frame">
+      <img
+        class="media-img"
+        alt="Sunlit stone facade of a corporate office building"
+        loading="lazy"
+        src="{{ url_for('static', filename='assets/photo-1.jpg') }}"
+      />
+    </figure>
 
-            </h2>
-          </div>
+    <div class="split-copy">
+      <div class="label label-line">The company</div>
+      <h2>
+        A CONSISTENT
+        MEASURED APPROACH.
+      </h2>
 
-          <div class="company-grid split-media-grid split-media--right">
-          <div class="split-copy">
-
-            <div class="company-side">
-              <p class="body">
-                Investment in commercial enterprises is the company's primary activity.
-<br>
-To that end, our approach is rooted in careful consideration and an enduring view. We recognise that each investment decision requires its own assessment, while the principles informing those decisions should remain consistent.              </p>
-              <p class="body">
-For us, continuity means maintaining a clear purpose while allowing time for thoughtful evaluation. It is an outlook grounded in patience, discipline and attention to the responsibilities of ownership, ensuring growth and success for all stakeholders.              </p>
-
-              
-            </div>
-          </div>
-
-          <figure class="media media--company media--frame">
-            <img
-              class="media-img"
-              alt="Sunlit stone facade of a corporate office building"
-              loading="lazy"
-              src="{{ url_for('static', filename='assets/photo-1.jpg') }}"
-            />
-          </figure>
-          </div>
-        </div>
-      </section>
+      <div class="company-side">
+        <p class="body">
+          Investment in commercial enterprises is the company's primary activity.
+          <br />
+          To that end, our approach is rooted in careful consideration and an enduring view. We recognise that each investment decision requires its own assessment, while the principles informing those decisions should remain consistent.
+        </p>
+        <p class="body">
+          For us, continuity means maintaining a clear purpose while allowing time for thoughtful evaluation. It is an outlook grounded in patience, discipline and attention to the responsibilities of ownership, ensuring growth and success for all stakeholders.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+    
 
       <!-- PERSPECTIVE BAND (UPDATED FULL-WIDTH CONTRAST BAND) -->
       <section
@@ -257,6 +252,7 @@ For us, continuity means maintaining a clear purpose while allowing time for tho
     <div class="section-heading">
       <h2>
         Different fields.
+        <br>
         <em>One perspective.</em>
       </h2>
       <br>
@@ -332,52 +328,50 @@ For us, continuity means maintaining a clear purpose while allowing time for tho
         </div>
       </section>
 
-      <!-- 04 / GOVERNANCE & DISCLOSURE (UPDATED SPLIT LAYOUT) -->
+     <!-- 04 / GOVERNANCE & DISCLOSURE (UPDATED SPLIT LAYOUT) -->
       <section class="section governance" id="governance">
         <div class="wrap">
-          <div class="section-heading">
-           <div class="label label-line">Governance</div>
-            <h2>
-              Private in practice.
-              <br />
-              <em>Clear in purpose.</em>
-            </h2>
-          </div>
-
           <div class="governance-grid split-media-grid split-media--right">
-          <div class="split-copy">
-            <div class="governance-copy">
-              <p>
-                Simogro's internal approach emphasises defined responsibilities,
-                administrative discipline and appropriate record management.
-                Corporate matters are addressed within the applicable legal and
-                operational framework.
-              </p>
-              <p>
-                Information concerning associated entities, private
-                arrangements, counterparties and commercial interests is not
-                generally published. Relevant particulars may be provided to
-                properly authorised parties as part of legitimate due
-                diligence or regulatory processes.
-              </p>
-              <div class="notice">
-                
-This website offers a general introduction to Simogro. Company information is provided where required by applicable law and through appropriate channels for legitimate corporate enquiries.
+            <div class="split-copy">
+              <div class="section-heading">
+                <div class="label label-line">Governance</div>
+                <h2>
+                  Private in practice.
+                  <br />
+                  <em>Clear in purpose.</em>
+                </h2>
+              </div>
 
-The content of this website does not constitute an offer or invitation to invest.
+              <div class="governance-copy">
+                <p>
+                  Simogro's internal approach emphasises defined responsibilities,
+                  administrative discipline and appropriate record management.
+                  Corporate matters are addressed within the applicable legal and
+                  operational framework.
+                </p>
+                <p>
+                  Information concerning associated entities, private
+                  arrangements, counterparties and commercial interests is not
+                  generally published. Relevant particulars may be provided to
+                  properly authorised parties as part of legitimate due
+                  diligence or regulatory processes.
+                </p>
+                <div class="notice">
+                  This website offers a general introduction to Simogro. Company information is provided where required by applicable law and through appropriate channels for legitimate corporate enquiries.
 
+                  The content of this website does not constitute an offer or invitation to invest.
+                </div>
               </div>
             </div>
-          </div>
 
-          <figure class="media media--governance media--frame">
-            <img
-              class="media-img"
-              alt="A boardroom prepared for a corporate meeting"
-              loading="lazy"
-              src="{{ url_for('static', filename='assets/fdsf.jpg') }}"
-            />
-          </figure>
+            <figure class="media media--governance media--frame">
+              <img
+                class="media-img"
+                alt="A boardroom prepared for a corporate meeting"
+                loading="lazy"
+                src="{{ url_for('static', filename='assets/fdsf.jpg') }}"
+              />
+            </figure>
           </div>
         </div>
       </section>
