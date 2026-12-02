@@ -2326,3 +2326,461 @@ h2:not(:has(em)) {
     display: none;
   }
 }
+/* =====================================================================
+   LEGAL / POLICY PAGES: NORMAL CASE HEADINGS (NO ALL-CAPS)
+   ===================================================================== */
+.policy-hero h1,
+.policy-hero h1 em,
+.policy-copy h2,
+.legal-hero h1,
+.legal-text h2,
+.cookie-settings-controls h2 {
+  text-transform: none !important;
+}
+/* =====================================================================
+   LEGAL PAGES: EXACT HEADING & PARAGRAPH INDENTATION + SENTENCE CASE
+   ===================================================================== */
+.policy-hero h1,
+.policy-hero h1 em,
+.policy-copy h2,
+.legal-hero h1,
+.legal-text h2,
+.cookie-settings-controls h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  text-transform: none !important;
+}
+
+.policy-copy h2.has-num {
+  display: grid;
+  grid-template-columns: var(--num-col, auto) minmax(0, 1fr);
+  align-items: baseline;
+  column-gap: 0.35em;
+}
+
+.policy-copy h2.has-num .sec-num {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+/* Indent paragraphs, lists, and sub-items to match the exact start of the heading text */
+.policy-copy article[data-indent] > p,
+.policy-copy article[data-indent] > ul,
+.policy-copy article[data-indent] > ol {
+  padding-left: var(--indent-px, 0px);
+  width: 100%;
+  box-sizing: border-box;
+}
+/* =====================================================================
+   PERSPECTIVE BAND: BREAK AFTER "QUIET IN APPROACH." ONTO A NEW LINE
+   ===================================================================== */
+.split-image h2 {
+  white-space: normal !important;
+  line-height: 1.15;
+}
+
+.split-image h2 br {
+  display: inline !important;
+}
+
+.split-image h2 em {
+  display: block !important;
+}
+/* =====================================================================
+   ORIGIN BANNER: BREAK AFTER "DIFFERENT FIELDS." ONTO A NEW LINE
+   ===================================================================== */
+.section.origin-banner .section-heading h2 {
+  white-space: normal !important;
+  line-height: 1.15;
+}
+
+.section.origin-banner .section-heading h2 br {
+  display: inline !important;
+}
+
+.section.origin-banner .section-heading h2 em {
+  display: block !important;
+}
+/* =====================================================================
+   OUR APPROACH: BREAK AFTER "BUILT ON JUDGEMENT." ONTO A NEW LINE
+   ===================================================================== */
+.principles-heading h2 {
+  white-space: normal !important;
+  line-height: 1.15;
+}
+
+.principles-heading h2 br {
+  display: inline !important;
+}
+
+.principles-heading h2 em {
+  display: block !important;
+}
+/* =====================================================================
+   POLICY PAGES: EXACT PIXEL ALIGNMENT AFTER NUMBERING + SENTENCE CASE
+   ===================================================================== */
+.policy-hero h1,
+.policy-hero h1 em,
+.policy-copy h2,
+.legal-hero h1,
+.legal-text h2,
+.cookie-settings-controls h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  text-transform: none !important;
+}
+
+.policy-copy article[data-exact-indent] > p,
+.policy-copy article[data-exact-indent] > ul,
+.policy-copy article[data-exact-indent] > ol {
+  padding-left: var(--exact-indent) !important;
+  box-sizing: border-box !important;
+}
+
+/* =====================================================================
+   POLICY PAGES: JUSTIFY PARAGRAPH TEXT
+   ===================================================================== */
+.policy-copy article p {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: none;
+}
+
+/* Keep short contact detail blocks and cookie control status left-aligned */
+.policy-copy article p:has(strong:first-child),
+.cookie-settings-controls p {
+  text-align: left;
+}
+/* =====================================================================
+   POLICY PAGES: EXACT PROPORTIONAL LEFT PADDING FOR NUMBERED SECTIONS (-8%)
+   ===================================================================== */
+
+/* Single-digit sections (1. through 9.) */
+.policy-copy article:nth-child(n + 2) p,
+.policy-copy article:nth-child(n + 2) ul,
+.policy-copy article:nth-child(n + 2) ol {
+  padding-left: calc(var(--section-heading-size) * 0.986) !important;
+  box-sizing: border-box !important;
+}
+
+/* Double-digit sections (10. onward) */
+.policy-copy article:nth-child(n + 11) p,
+.policy-copy article:nth-child(n + 11) ul,
+.policy-copy article:nth-child(n + 11) ol {
+  padding-left: calc(var(--section-heading-size) * 1.526) !important;
+}
+
+@media (max-width: 640px) {
+  .policy-copy article:nth-child(n + 2) p,
+  .policy-copy article:nth-child(n + 2) ul,
+  .policy-copy article:nth-child(n + 2) ol {
+    padding-left: clamp(25px, 8vw, 38px) !important;
+  }
+
+  .policy-copy article:nth-child(n + 11) p,
+  .policy-copy article:nth-child(n + 11) ul,
+  .policy-copy article:nth-child(n + 11) ol {
+    padding-left: clamp(38px, 12.2vw, 56px) !important;
+  }
+}
+/* =====================================================================
+   FOOTER: REMOVE DUPLICATE PSEUDO-ELEMENT & MATCH LINK SIZE
+   ===================================================================== */
+.footer-links {
+  display: flex;
+  align-items: center;
+}
+
+.footer-links a,
+.footer-links a[href$="#top"] {
+  font-size: 11px !important;
+  letter-spacing: 0.16em !important;
+  line-height: 1 !important;
+  display: inline-flex;
+  align-items: center;
+}
+
+.footer-links a[href="#top"]::before,
+.footer-links a[href="#top"]::after,
+.footer-links a[href$="#top"]::before,
+.footer-links a[href$="#top"]::after {
+  content: none !important;
+  display: none !important;
+}
+/* =====================================================================
+   PERSPECTIVE BAND (.split-image): REDUCE HEIGHT BY 40%
+   ===================================================================== */
+.split-image {
+  min-height: clamp(270px, 36vh, 390px) !important;
+  padding-top: clamp(48px, 6vw, 84px) !important;
+  padding-bottom: clamp(48px, 6vw, 84px) !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.split-image .split-image-inner {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  min-height: 0 !important;
+}
+/* =====================================================================
+   POLICY PAGES: BLACK & WHITE HERO BACKGROUND IMAGES
+   ===================================================================== */
+.policy-hero .hero-art,
+.legal-hero .hero-art {
+  filter: grayscale(100%) !important;
+  -webkit-filter: grayscale(100%) !important;
+}
+/* =====================================================================
+   #COMPANY SECTION: IMAGE ON LEFT, LEFT-ALIGNED CONTENT ON RIGHT
+   ===================================================================== */
+#company .company-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+
+#company .media--company {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+#company .split-copy {
+  grid-column: 2;
+  grid-row: 1;
+  text-align: left !important;
+  align-items: flex-start !important;
+}
+
+#company .split-copy .label,
+#company .split-copy .label-line {
+  justify-content: flex-start !important;
+  text-align: left !important;
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+
+#company .split-copy h2,
+#company .company-side,
+#company .company-side p {
+  text-align: left !important;
+  margin-left: 0 !important;
+}
+
+@media (max-width: 900px) {
+  #company .company-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #company .media--company,
+  #company .split-copy {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
+/* =====================================================================
+   #COMPANY SECTION: TIGHTER GAP & WIDER TEXT COLUMN
+   ===================================================================== */
+#company .company-grid {
+  display: grid !important;
+  grid-template-columns: 0.88fr 1.12fr !important;
+  column-gap: clamp(24px, 3vw, 44px) !important;
+  row-gap: 32px !important;
+  align-items: center !important;
+}
+
+#company .media--company {
+  grid-column: 1;
+  grid-row: 1;
+  width: 100%;
+  margin: 0 !important;
+}
+
+#company .split-copy {
+  grid-column: 2;
+  grid-row: 1;
+  width: 100% !important;
+  max-width: none !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+  text-align: left !important;
+  align-items: flex-start !important;
+}
+
+#company .split-copy .label,
+#company .split-copy .label-line {
+  justify-content: flex-start !important;
+  text-align: left !important;
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+
+#company .split-copy h2,
+#company .company-side,
+#company .company-side p {
+  width: 100% !important;
+  max-width: none !important;
+  text-align: left !important;
+  margin-left: 0 !important;
+}
+
+@media (max-width: 900px) {
+  #company .company-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  #company .media--company,
+  #company .split-copy {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
+/* =====================================================================
+   #GOVERNANCE SECTION: EQUAL 48% / 48% SPLIT WITH 4% CENTER GAP
+   ===================================================================== */
+#governance .governance-grid {
+  display: grid !important;
+  grid-template-columns: 48% 48% !important;
+  justify-content: space-between !important;
+  column-gap: 4% !important;
+  row-gap: 32px !important;
+  align-items: center !important;
+  width: 100% !important;
+}
+
+#governance .split-copy {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  padding-right: 0 !important;
+  margin-left: 0 !important;
+  text-align: left !important;
+  align-items: flex-start !important;
+}
+
+#governance .section-heading {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 clamp(20px, 2.4vw, 32px) 0 !important;
+  text-align: left !important;
+  align-items: flex-start !important;
+}
+
+#governance .section-heading .label,
+#governance .section-heading .label-line {
+  justify-content: flex-start !important;
+  text-align: left !important;
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+
+#governance .section-heading h2,
+#governance .governance-copy,
+#governance .governance-copy p,
+#governance .notice {
+  width: 100% !important;
+  max-width: 100% !important;
+  text-align: left !important;
+  margin-left: 0 !important;
+}
+
+#governance .media--governance {
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+}
+
+@media (max-width: 900px) {
+  #governance .governance-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  #governance .split-copy,
+  #governance .media--governance {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
+/* =====================================================================
+   #GOVERNANCE HEADING: ALLOW WRAPPING & FORCE WHITE <em> TO NEW LINE
+   ===================================================================== */
+#governance .section-heading h2 {
+  white-space: normal !important;
+  overflow-wrap: break-word;
+}
+
+#governance .section-heading h2 br {
+  display: inline !important;
+}
+
+#governance .section-heading h2 em {
+  display: block !important;
+  margin-top: 0.1em;
+}
+/* =====================================================================
+   FOOTER: REFINED EDITORIAL STYLING FOR ADDRESS LINE (NO LAYOUT SHIFT)
+   ===================================================================== */
+.footer-address {
+  font-style: normal !important;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 6px 0;
+  font-family: inherit;
+  font-size: 11px !important;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.58);
+}
+
+.footer-address .footer-sep {
+  color: rgba(200, 169, 110, 0.45);
+  user-select: none;
+}
+
+.footer-address a {
+  color: rgba(212, 184, 134, 0.85);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-address a:hover {
+  color: #ffffff;
+}
+
+@media (max-width: 640px) {
+  .footer-address {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+
+  .footer-address .footer-sep {
+    display: none;
+  }
+}
+
+/* Match policy hero title typography to the index hero. */
+.policy-hero h1,
+.policy-hero h1 em {
+  font-family: var(--serif) !important;
+  font-size: var(--section-heading-size) !important;
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  text-transform: uppercase !important;
+}
+
+@media (max-width: 640px) {
+  .policy-hero h1,
+  .policy-hero h1 em {
+    font-size: clamp(1.8rem, 8.4vw, 2.4rem) !important;
+  }
+}
