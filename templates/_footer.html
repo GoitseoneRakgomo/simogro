@@ -2,20 +2,31 @@
   <div class="wrap">
     <div class="footer-main">
       <a class="footer-brand" href="{{ url_for('home') }}#top">
-        <span class="footer-word">SIMOGRO</span>
-        <small class="footer-sub">AD ASTRA PER ASPERA SILENTIO ET IMPETU</small>
+        <img
+          alt="Simogro"
+          src="{{ url_for('static', filename='assets/logo-primary.png') }}"
+        />
       </a>
       <nav aria-label="Legal and footer navigation" class="footer-links">
-        <a href="{{ url_for('privacy_policy') }}">Privacy Policy</a>        
-        <a href="{{ url_for('terms_of_use') }}">Terms of Use</a>
-        <a href="{{ url_for('cookie_policy') }}">Cookie Policy</a>
+        <a
+          href="{{ url_for('privacy_policy') }}"
+          {% if request.endpoint in ('privacy_policy', 'privacy') %}aria-current="page" class="is-active"{% endif %}
+        >Privacy Policy</a>
+        <a
+          href="{{ url_for('terms_of_use') }}"
+          {% if request.endpoint in ('terms_of_use', 'terms') %}aria-current="page" class="is-active"{% endif %}
+        >Terms of Use</a>
+        <a
+          href="{{ url_for('cookie_policy') }}"
+          {% if request.endpoint in ('cookie_policy', 'cookie_settings') %}aria-current="page" class="is-active"{% endif %}
+        >Cookie Policy</a>
         <a href="#top">Back to top ↑</a>
       </nav>
     </div>
   <div class="footer-rule"></div>
 
     <address class="footer-address">
-      <span>001 - 34083 IFZA Business Park, DDP, Dubai, UAE</span>
+      <span>Dubai Silicon Oasis, Dubai, United Arab Emirates</span>
       <span class="footer-sep" aria-hidden="true">|</span>
       <a href="tel:+971585864902">+971 58 586 4902</a>
     </address>

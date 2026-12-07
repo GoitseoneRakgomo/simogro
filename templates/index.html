@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 
 {% block title %}
-    <title>Simogro Corp. | Long-term perspective.</title>
+    <title>SIMOGRO Corp. | Long-term perspective.</title>
 {% endblock %}
 {% block description %}
     <meta
@@ -13,12 +13,10 @@
 {% block content %}
 <header class="mast">
     <a aria-label="Simogro home" class="brand" href="#top">
-      <span class="brand-fallback" style="display: flex">
-        <img
-          alt=""
-          src="{{ url_for('static', filename='assets/logo-primary.png') }}"
-        />
-      </span>
+      <img
+        alt="Simogro"
+        src="{{ url_for('static', filename='assets/Simogro - Horizontal Logo(RE-REFINED).png') }}"
+      />
     </a>
     <div class="mast-right">
       <button
@@ -83,28 +81,7 @@
          
         </div>
       </div>
-      <div aria-hidden="true" class="wave">
-        <svg preserveaspectratio="none" viewbox="0 0 1500 90">
-          <path
-            d="M-35 67Q180 135 423 55T880 49T1400 55T1550 74"
-            fill="none"
-            stroke="#c5a768"
-            stroke-width="1"
-          ></path>
-          <path
-            d="M-35 75Q180 143 423 63T880 57T1400 63T1550 82"
-            fill="none"
-            stroke="#c5a768"
-            stroke-width=".7"
-          ></path>
-          <path
-            d="M-35 84Q180 152 423 72T880 66T1400 72T1550 91"
-            fill="none"
-            stroke="#c5a768"
-            stroke-width=".5"
-          ></path>
-        </svg>
-      </div>
+    
     </section>
       <!-- 01 / THE COMPANY (UPDATED LAYOUT) -->
       <section class="section" id="company">
@@ -120,15 +97,15 @@
 
     <div class="split-copy">
       <div class="label label-line">The company</div>
-      <h2>
-        A CONSISTENT
-        MEASURED APPROACH.
+      <h2 class="company-heading">
+        A CONSISTENT MEASURED<br />
+        APPROACH.
       </h2>
 
       <div class="company-side">
         <p class="body">
           Investment in commercial enterprises is the company's primary activity.
-          <br />
+          <br /> <br />
           To that end, our approach is rooted in careful consideration and an enduring view. We recognise that each investment decision requires its own assessment, while the principles informing those decisions should remain consistent.
         </p>
         <p class="body">
@@ -144,7 +121,7 @@
       <section
         aria-label="Our perspective"
         class="split-image"
-        style="--bg-image: url('{{ url_for('static', filename='assets/photo-2.jpg') }}'); --bg-position: 58% 42%;"
+        style="--bg-image: url('{{ url_for('static', filename='assets/eww.jpg') }}'); --bg-position: 58% 42%;"
       >
         <div class="wrap split-image-inner">
           <h2>
@@ -160,7 +137,7 @@
         <div class="wrap activities-split">
           <div class="activities-sidebar">
             
-            <div class="label label-line">Our focus</div>
+            <div class="label label-line">Our Focus</div>
             <h2>
               Interests across
               disciplines.
@@ -179,8 +156,7 @@
                 </div>
               </div>
               <h3>
-                Commercial
-                enterprise
+                Commercial Enterprise
               </h3>
               <p>
                 Principal involvement in commercial enterprises, strategic initiatives and associated company interests.
@@ -195,8 +171,7 @@
                 </div>
               </div>
               <h3>
-                Capital &amp;
-                participations
+                Capital &amp; Participations
               </h3>
               <p>
                 Historical activity in related company financing and proprietary investments.
@@ -211,8 +186,7 @@
                 </div>
               </div>
               <h3>
-                Technology
-                &amp; systems
+                Technology &amp; Systems
               </h3>
               <p>
                 Experience in developing custom information systems and operational tools.
@@ -226,9 +200,7 @@
                 </div>
               </div>
               <h3>
-                Corporate
-                <br />
-                oversight
+                Corporate Oversight
               </h3>
               <p>
                 Administration, coordination, project management and support for businesses 
@@ -281,7 +253,7 @@
         <div class="wrap">
           <div class="principles-heading">
          
-            <div class="label">Our approach</div>
+            <div class="label">Our Approach</div>
             <h2>
               Built on judgement.
               <em>Guided by principles.</em>
