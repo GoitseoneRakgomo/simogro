@@ -15,7 +15,7 @@
     <a aria-label="Simogro home" class="brand" href="#top">
       <img
         alt="Simogro"
-        src="{{ url_for('static', filename='assets/Simogro - Horizontal Logo(RE-REFINED).png') }}"
+        src="{{ url_for('static', filename='assets/Untitled Design(29).png') }}"
       />
     </a>
     <div class="mast-right">
@@ -471,8 +471,6 @@
 
 {% block scripts %}
     <script>
-      const menuToggle = document.querySelector(".menu-toggle");
-      const primaryMenu = document.querySelector("#primary-menu");
       const backgroundVideo = document.querySelector(".contact-section .bg-media video, .contact-section .bg-media");
 
       if (backgroundVideo && backgroundVideo.tagName === 'VIDEO') {
@@ -484,33 +482,6 @@
           }, 8000);
         });
       }
-
-      function closePrimaryMenu() {
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Open navigation menu");
-        primaryMenu.classList.remove("is-open");
-      }
-
-      menuToggle.addEventListener("click", () => {
-        const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
-        menuToggle.setAttribute("aria-expanded", String(!isOpen));
-        menuToggle.setAttribute(
-          "aria-label",
-          isOpen ? "Open navigation menu" : "Close navigation menu",
-        );
-        primaryMenu.classList.toggle("is-open", !isOpen);
-      });
-
-      primaryMenu.querySelectorAll("a").forEach((link) => {
-        link.addEventListener("click", closePrimaryMenu);
-      });
-
-      document.addEventListener("keydown", (event) => {
-        if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
-          closePrimaryMenu();
-          menuToggle.focus();
-        }
-      });
 
       /* Missing picture? Show the quiet placeholder instead of a broken icon. */
       document.querySelectorAll("img.media-img,img.bg-media").forEach((img) => {

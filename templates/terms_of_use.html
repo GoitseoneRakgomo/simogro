@@ -16,17 +16,28 @@
   <a aria-label="Simogro home" class="brand" href="{{ url_for('home') }}#top">
     <img
       alt="Simogro"
-      src="{{ url_for('static', filename='assets/Simogro - Horizontal Logo(RE-REFINED).png') }}"
+      src="{{ url_for('static', filename='assets/Untitled Design(29).png') }}"
     />
   </a>
   <div class="mast-right">
-    <nav aria-label="Primary navigation" class="nav">
-      <a href="{{ url_for('home') }}#company">The company</a>
-      <a href="{{ url_for('home') }}#scope">Our focus</a>
-      <a href="{{ url_for('home') }}#approach">Our approach</a>
-      <a href="{{ url_for('home') }}#governance">Governance</a>
-    </nav>
-    <a class="top-contact" href="{{ url_for('home') }}">Back to home</a>
+    <button
+      aria-controls="primary-menu"
+      aria-expanded="false"
+      aria-label="Open navigation menu"
+      class="menu-toggle"
+      type="button"
+    >
+      <span></span><span></span><span></span>
+    </button>
+    <div class="mast-menu" id="primary-menu">
+      <nav aria-label="Primary navigation" class="nav">
+        <a href="{{ url_for('home') }}#company">The company</a>
+        <a href="{{ url_for('home') }}#scope">Our focus</a>
+        <a href="{{ url_for('home') }}#approach">Our approach</a>
+        <a href="{{ url_for('home') }}#governance">Governance</a>
+      </nav>
+      <a class="top-contact" href="{{ url_for('home') }}">Back to home</a>
+    </div>
   </div>
 </header>
 
@@ -51,9 +62,7 @@
             made available through it.
           </p>
         </div>
-        <div class="hero-bottom">
-          <a class="discover" href="#policy-content">Continue ↓</a>
-        </div>
+      
       </div>
     </section>
 

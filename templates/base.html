@@ -87,6 +87,38 @@
         element.textContent = new Date().getFullYear();
       });
 
+      const menuToggle = document.querySelector(".menu-toggle");
+      const primaryMenu = document.querySelector("#primary-menu");
+
+      if (menuToggle && primaryMenu) {
+        const closePrimaryMenu = () => {
+          menuToggle.setAttribute("aria-expanded", "false");
+          menuToggle.setAttribute("aria-label", "Open navigation menu");
+          primaryMenu.classList.remove("is-open");
+        };
+
+        menuToggle.addEventListener("click", () => {
+          const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+          menuToggle.setAttribute("aria-expanded", String(!isOpen));
+          menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Open navigation menu" : "Close navigation menu",
+          );
+          primaryMenu.classList.toggle("is-open", !isOpen);
+        });
+
+        primaryMenu.querySelectorAll("a").forEach((link) => {
+          link.addEventListener("click", closePrimaryMenu);
+        });
+
+        document.addEventListener("keydown", (event) => {
+          if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
+            closePrimaryMenu();
+            menuToggle.focus();
+          }
+        });
+      }
+
       const loadingScreen = document.querySelector(".loading-screen");
       const loadingStarted = performance.now();
       let loadingFallback;
