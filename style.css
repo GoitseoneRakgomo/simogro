@@ -1306,3 +1306,1876 @@ button,
 .brand-fallback {
   align-items: flex-start;
 }
+/* =====================================================================
+   BRAND ICONS (public/static/icons/web/*.webp)
+   ===================================================================== */
+
+/* Section-level icon sitting above each section heading */
+.section-icon {
+  display: block;
+  width: clamp(68px, 6.5vw, 96px);
+  height: clamp(68px, 6.5vw, 96px);
+  margin: 0 0 26px;
+}
+.section-icon-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Centred headings: Our focus + Approach */
+.activities-sidebar .section-icon,
+.principles-heading .section-icon {
+  margin-inline: auto;
+}
+
+/* Principle cards: let the artwork stand on its own (no ring behind it) */
+.principles .principle-icon {
+  width: 64px;
+  height: 64px;
+  margin-bottom: 22px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+.principle-icon .principle-icon-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.principles .principle:hover .principle-icon {
+  border: 0;
+  background: none;
+  transform: scale(1.08);
+}
+
+@media (max-width: 720px) {
+  .section-icon { width: 64px; height: 64px; margin-bottom: 20px; }
+  .principles .principle-icon { width: 54px; height: 54px; margin-bottom: 18px; }
+}
+
+/* Focus cards: brand icon + centred heading */
+.scope-matrix .scope-card-head {
+  justify-content: center;
+}
+.scope-matrix .scope-card-icon {
+  width: 64px;
+  height: 64px;
+  flex: 0 0 64px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+.scope-card-icon .scope-card-icon-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.scope-matrix .scope-card:hover .scope-card-icon {
+  border: 0;
+  background: none;
+  transform: scale(1.08);
+}
+.scope-matrix .scope-card h3 {
+  text-align: center;
+}
+
+/* =====================================================================
+   UNIFIED SECTION HEADINGS
+   Centred, one line, at the top of every section (matches Contact).
+   ===================================================================== */
+:root {
+  --section-heading-size: clamp(1.15rem, 2.5vw, 3rem);
+}
+
+/* Heading block that sits above a section's content */
+.section-heading {
+  text-align: center;
+  margin: 0 auto clamp(40px, 5vw, 68px);
+}
+.section-heading .section-icon {
+  margin-inline: auto;
+}
+.section-heading .label-line {
+  justify-content: center;
+}
+
+/* Every section heading: same size, centred, single line */
+.section-heading h2,
+.activities-sidebar h2,
+.principles-heading h2,
+.contact-header h2,
+.split-image h2 {
+  font-size: var(--section-heading-size) !important;
+  line-height: 1.12;
+  text-align: center;
+  white-space: nowrap;
+  margin-top: 0;
+  margin-inline: auto;
+  max-width: none;
+}
+.section-heading h2 br,
+.activities-sidebar h2 br,
+.principles-heading h2 br,
+.contact-header h2 br,
+.split-image h2 br {
+  display: none;
+}
+.section-heading h2 em,
+.activities-sidebar h2 em,
+.principles-heading h2 em,
+.contact-header h2 em,
+.split-image h2 em {
+  display: inline;
+}
+
+/* Full-width image band: centre its heading too */
+.split-image-inner {
+  text-align: center;
+}
+.split-image-inner .label-line {
+  justify-content: center;
+}
+
+/* Phones: a single line would be unreadably small, so allow wrapping */
+@media (max-width: 640px) {
+  .section-heading h2,
+  .activities-sidebar h2,
+  .principles-heading h2,
+  .contact-header h2,
+  .split-image h2 {
+    font-size: clamp(1.5rem, 7vw, 2rem) !important;
+    white-space: normal;
+  }
+}
+
+/* =====================================================================
+   CARD ICONS + HEADINGS: CENTRED (Approach principles + Our focus cards)
+   Desktop icons are 10% smaller (64px -> 58px)
+   ===================================================================== */
+
+/* --- Approach: principle cards ------------------------------------- */
+.principles .principle-icon {
+  display: block;
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 22px;          /* auto side margins = centred */
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+.principles .principle h3 {
+  text-align: center;
+}
+
+/* --- Our focus: scope cards ---------------------------------------- */
+.scope-matrix .scope-card-head {
+  display: flex;
+  justify-content: center;
+}
+.scope-matrix .scope-card-icon {
+  width: 58px;
+  height: 58px;
+  flex: 0 0 58px;
+  margin: 0 auto;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+.scope-matrix .scope-card h3 {
+  text-align: center;
+}
+
+/* --- Shared: image fills its frame --------------------------------- */
+.principle-icon-img,
+.scope-card-icon-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* --- Mobile: keep the larger icon size, still centred -------------- */
+@media (max-width: 720px) {
+  .principles .principle-icon {
+    width: 54px;
+    height: 54px;
+    margin: 0 auto 18px;
+  }
+  .scope-matrix .scope-card-icon {
+    width: 64px;
+    height: 64px;
+    flex: 0 0 64px;
+  }
+  .principles .principle h3,
+  .scope-matrix .scope-card h3 {
+    text-align: center;
+  }
+}
+/* Focus cards: let the paragraph use the full card width */
+.scope-matrix .scope-card p {
+  max-width: none;
+  width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* Right padding matches the left, so the text sits evenly in the card */
+.scope-matrix .scope-card {
+  padding-left: clamp(20px, 2.2vw, 32px);
+  padding-right: clamp(20px, 2.2vw, 32px);
+}
+/* =====================================================================
+   HEADINGS +20%  /  REDUCED SECTION TOP PADDING
+   ===================================================================== */
+
+/* Section headings (centred, one line) */
+:root {
+  --section-heading-size: clamp(1.38rem, 3vw, 3.6rem);
+}
+
+/* Hero + legal headings (+20% on the shared heading size) */
+.hero h1,
+.legal-hero h1,
+.legal-text h2 {
+  font-size: calc(var(--heading-size) * 1.2) !important;
+}
+
+/* Card headings (Our focus + Approach) */
+.activities .scope-matrix .scope-card h3,
+.principles .principle h3 {
+  font-size: clamp(28.8px, 2.88vw, 40.8px) !important;
+  overflow-wrap: break-word;
+}
+.scope-matrix .scope-card {
+  padding-left: clamp(16px, 1.6vw, 24px);
+  padding-right: clamp(16px, 1.6vw, 24px);
+}
+
+/* Reduced top padding for every section */
+.section,
+.contact-section {
+  padding-top: clamp(48px, 5vw, 80px);
+}
+.split-image-inner {
+  padding-top: clamp(48px, 5vw, 80px);
+}
+
+@media (max-width: 640px) {
+  .section-heading h2,
+  .activities-sidebar h2,
+  .principles-heading h2,
+  .contact-header h2,
+  .split-image h2 {
+    font-size: clamp(1.8rem, 8.4vw, 2.4rem) !important;
+  }
+}
+
+@media (max-width: 720px) {
+  .section,
+  .contact-section {
+    padding-top: 40px;
+  }
+  .split-image-inner {
+    padding-top: 44px;
+  }
+  .activities .scope-matrix .scope-card h3,
+  .principles .principle h3 {
+    font-size: clamp(28.8px, 7vw, 32px) !important;
+  }
+}
+/* =====================================================================
+   HERO + LEGAL HEADINGS: same size as every other section heading
+   ===================================================================== */
+.hero h1,
+.legal-hero h1,
+.legal-text h2 {
+  font-size: var(--section-heading-size) !important;
+  line-height: 1.12;
+}
+
+@media (max-width: 640px) {
+  .hero h1,
+  .legal-hero h1,
+  .legal-text h2 {
+    font-size: clamp(1.8rem, 8.4vw, 2.4rem) !important;
+  }
+}
+/* =====================================================================
+   POLICY PAGES: align body content with the nav logo (left) and the
+   "Back to home" button (right)
+   ===================================================================== */
+.policy-content .wrap {
+  width: calc(100% - var(--page-gutter) - var(--page-gutter));
+  max-width: 1484px;
+  margin: 0 auto;
+  padding-inline: 0;
+}
+
+.policy-copy {
+  max-width: none;
+  margin: 0;
+}
+
+.policy-copy h2,
+.policy-copy p {
+  max-width: 900px;
+  text-align: left;
+}
+.split-image-inner .label {
+  display: flex !important;
+  justify-content: center;
+  margin: 0 0 18px;
+  font: 400 12px/1.5 var(--sans);
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+/* =====================================================================
+   SHOW ALL SECTION EYEBROWS
+   (Company, Our focus, Approach, Governance, Contact + image band)
+   ===================================================================== */
+main .section .label,
+main .split-image .label,
+main .section-heading .label,
+main .activities-sidebar .label,
+main .principles-heading .label,
+main .contact-header .label {
+  display: flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  width: 100%;
+  height: auto !important;
+  margin: 0 0 18px;
+  font: 400 12px/1.5 var(--sans);
+  letter-spacing: 0.26em;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+/* Remove the decorative line before the label so it centres cleanly */
+main .section .label::before,
+main .split-image .label::before {
+  content: none !important;
+}
+
+@media (max-width: 640px) {
+  main .section .label,
+  main .split-image .label {
+    font-size: 11px;
+    letter-spacing: 0.2em;
+  }
+}
+/* =====================================================================
+   ALL HEADINGS MATCH THE COMPANY HEADING
+   Same size, same casing (all caps), same spacing
+   ===================================================================== */
+.section-heading h2,
+.activities-sidebar h2,
+.principles-heading h2,
+.contact-header h2,
+.split-image h2,
+.activities .scope-matrix .scope-card h3,
+.principles .principle h3 {
+  font-size: var(--section-heading-size) !important;
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+/* Gold highlighted part keeps the exact same size and casing */
+.section-heading h2 em,
+.activities-sidebar h2 em,
+.principles-heading h2 em,
+.contact-header h2 em,
+.split-image h2 em {
+  font-size: inherit;
+  font-weight: inherit;
+  font-style: normal;
+  letter-spacing: inherit;
+  text-transform: inherit;
+}
+
+@media (max-width: 640px) {
+  .section-heading h2,
+  .activities-sidebar h2,
+  .principles-heading h2,
+  .contact-header h2,
+  .split-image h2,
+  .activities .scope-matrix .scope-card h3,
+  .principles .principle h3 {
+    font-size: clamp(1.8rem, 8.4vw, 2.4rem) !important;
+  }
+}
+/* =====================================================================
+   CARD HEADINGS: smaller than section headings
+   (Our focus cards + Approach principle cards)
+   ===================================================================== */
+.activities .scope-matrix .scope-card h3,
+.principles .principle h3 {
+  font-size: clamp(22px, 1.9vw, 32px) !important;
+  line-height: 1.15;
+  letter-spacing: 0;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 720px) {
+  .activities .scope-matrix .scope-card h3,
+  .principles .principle h3 {
+    font-size: clamp(22px, 6vw, 26px) !important;
+  }
+}
+/* =====================================================================
+   "DIFFERENT FIELDS. ONE PERSPECTIVE." SECTION
+   Full-width layout: picture starts at the logo's left edge, text ends
+   at the Contact button's right edge
+   ===================================================================== */
+#perspective .wrap {
+  width: calc(100% - var(--page-gutter) - var(--page-gutter));
+  max-width: 1484px;
+  margin: 0 auto;
+  padding-inline: 0;
+}
+
+#perspective .origin-grid {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding-inline: 0;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(40px, 6vw, 110px);
+}
+
+/* Picture fills its whole column (no 560px cap) */
+#perspective .media--origin,
+#perspective .split-media-grid > .media {
+  width: 100%;
+  max-width: none;
+  justify-self: stretch;
+  margin: 0;
+}
+
+/* Text fills its whole column and reaches the right edge */
+#perspective .split-copy,
+#perspective .origin-right {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding-inline: 0;
+}
+#perspective .origin-right p {
+  max-width: none;
+  text-align: left;
+}
+
+@media (max-width: 900px) {
+  #perspective .origin-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+/* =====================================================================
+   PREMIUM BANNER: "Different fields. One perspective."
+   ===================================================================== */
+.section.origin-banner {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-block: clamp(80px, 9vw, 150px);
+  background: #0d0d0c;
+  border-top: 1px solid rgba(197, 167, 104, 0.35);
+  border-bottom: 1px solid rgba(197, 167, 104, 0.35);
+}
+
+/* Photograph, darkened and desaturated */
+.origin-banner__bg {
+  position: absolute;
+  inset: 0;
+  z-index: -3;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 55% 50%;
+  filter: grayscale(1) contrast(1.08) brightness(0.5);
+}
+
+/* Dark gradient + vignette so the text always reads clearly */
+.section.origin-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(ellipse at 50% 50%, rgba(13, 13, 12, 0.15) 0%, rgba(13, 13, 12, 0.78) 100%),
+    linear-gradient(180deg, rgba(13, 13, 12, 0.88) 0%, rgba(13, 13, 12, 0.5) 50%, rgba(13, 13, 12, 0.9) 100%);
+}
+
+/* Fine gold inset frame */
+.section.origin-banner::after {
+  content: "";
+  position: absolute;
+  inset: clamp(14px, 1.6vw, 26px);
+  z-index: -1;
+  border: 1px solid rgba(197, 167, 104, 0.3);
+  pointer-events: none;
+}
+
+.origin-banner__inner {
+  text-align: center;
+}
+
+/* Gold divider with a diamond in the middle */
+.origin-banner__rule {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin: clamp(-20px, -1vw, 0px) auto clamp(34px, 4vw, 60px);
+}
+.origin-banner__rule::before,
+.origin-banner__rule::after {
+  content: "";
+  width: clamp(70px, 11vw, 180px);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #c5a768);
+}
+.origin-banner__rule::after {
+  transform: scaleX(-1);
+}
+.origin-banner__rule span {
+  width: 8px;
+  height: 8px;
+  border: 1px solid #c5a768;
+  transform: rotate(45deg);
+}
+
+/* Two text columns with a gold hairline between them */
+.origin-banner__cols {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+}
+.origin-banner__text {
+  max-width: none;
+  margin: 0;
+  padding: 6px clamp(28px, 6vw, 120px);
+  font: 300 clamp(15px, 1.15vw, 19px) / 1.95 var(--sans);
+  color: #d6d0c4;
+  text-align: center;
+}
+.origin-banner__text + .origin-banner__text {
+  border-left: 1px solid rgba(197, 167, 104, 0.4);
+}
+
+@media (max-width: 760px) {
+  .origin-banner__cols {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+  .origin-banner__text {
+    padding: 0 8px;
+  }
+  .origin-banner__text + .origin-banner__text {
+    border-left: 0;
+    border-top: 1px solid rgba(197, 167, 104, 0.4);
+    padding-top: 26px;
+  }
+}
+/* Banner text: one centred paragraph, no divider line */
+.origin-banner__text--single {
+  display: block;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 clamp(8px, 2vw, 24px);
+  border: 0;
+  text-align: center;
+  font: 300 clamp(15px, 1.2vw, 19px) / 1.95 var(--sans);
+  color: #d6d0c4;
+}
+/* Single paragraph: stop the old two-column grid from pushing it left */
+.origin-banner__cols {
+  display: block;
+  width: 100%;
+}
+.origin-banner__text--single {
+  display: block;
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Policy pages: body text spans the full content width
+   (logo edge on the left, Continue / Back button edge on the right) */
+.policy-content .policy-copy,
+.policy-content .policy-copy article,
+.policy-content .policy-copy h2,
+.policy-content .policy-copy h3,
+.policy-content .policy-copy p,
+.policy-content .policy-copy ul,
+.policy-content .policy-copy ol,
+.policy-content .policy-copy li,
+.policy-content .policy-copy table {
+  max-width: none;
+  width: 100%;
+}
+
+.policy-content .policy-copy p,
+.policy-content .policy-copy li {
+  text-align: justify;
+  text-justify: inter-word;
+}
+/* =====================================================================
+   EYEBROWS WHITE  /  SECTION HEADINGS GOLD
+   ===================================================================== */
+
+/* Eyebrows (01 / The company, 02 / Our focus, ...) */
+main .section .label,
+main .split-image .label,
+main .section-heading .label,
+main .activities-sidebar .label,
+main .principles-heading .label,
+main .contact-header .label {
+  color: #ffffff !important;
+}
+
+/* =====================================================================
+   POLICY PAGES: headings match the index section headings
+   same size, all caps, gold, one line
+   ===================================================================== */
+.policy-hero h1,
+.policy-hero h1 em,
+.policy-copy h2 {
+  font-family: var(--serif, inherit);
+  font-size: var(--section-heading-size) !important;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--gold) !important;
+}
+
+/* Hero title ("Privacy" / "Policy.") on one line, not stacked */
+.policy-hero h1 {
+  white-space: nowrap;
+}
+.policy-hero h1 em {
+  display: inline;
+}
+
+@media (max-width: 640px) {
+  .policy-hero h1,
+  .policy-hero h1 em,
+  .policy-copy h2 {
+    font-size: clamp(1.8rem, 8.4vw, 2.4rem) !important;
+  }
+  .policy-hero h1 {
+    white-space: normal;
+  }
+}
+
+/* Hero: tighter gap between the heading and the paragraph */
+.hero h1 {
+  margin: 28px 0 14px;
+}
+.hero .hero-copy > p.body {
+  margin-top: 0;
+}
+
+@media (max-width: 720px) {
+  .hero h1 {
+    margin: 24px 0 12px;
+  }
+}
+
+/* =====================================================================
+   POLICY PAGES: hero height + navigation bar match the index page
+   ===================================================================== */
+
+/* Same solid, fixed navigation bar as the index */
+.policy-mast {
+  position: fixed;
+  background: rgba(11, 11, 10, 0.94);
+}
+
+/* Same full-height hero as the index */
+.policy-hero,
+.policy-hero .hero-wrap {
+  min-height: 100svh;
+}
+
+.policy-hero .hero-copy {
+  padding-top: clamp(120px, 20vh, 240px);
+  padding-bottom: clamp(110px, 12vh, 150px);
+}
+
+@media (max-width: 720px) {
+  .policy-hero,
+  .policy-hero .hero-wrap {
+    min-height: 100svh;
+  }
+  .policy-hero .hero-copy {
+    padding-top: 110px;
+    padding-bottom: 110px;
+  }
+}
+.footer-brand {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: stretch;
+  line-height: 1;
+}
+
+.footer-word {
+  font-size: 38px;
+  letter-spacing: 0.24em;
+  margin-right: -0.24em; /* trims trailing letter-spacing so the 'O' aligns cleanly with the right edge */
+}
+
+.footer-sub {
+  margin-top: 8px;
+  font: 400 7.5px/1.3 var(--sans);
+  letter-spacing: 0.14em;
+  color: var(--gold);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.footer-sub {
+  margin-top: 8px;
+  font: 400 8.5px/1.3 var(--sans);
+  letter-spacing: 0.19em;
+  margin-right: -0.19em; /* trims trailing letter-spacing on the right edge */
+  color: var(--gold);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+/* =====================================================================
+   GOVERNANCE NOTICE BOX (10% SMALLER + ITALIC)
+   ===================================================================== */
+.governance .notice {
+  font-size: 14.4px !important;
+  font-style: italic;
+}
+/* =====================================================================
+   SCOPE CARDS: SINGLE-LINE SMALLER HEADINGS + CENTERED PARAGRAPHS
+   ===================================================================== */
+.activities .scope-matrix .scope-card {
+  align-items: center;
+  text-align: center;
+}
+
+.activities .scope-matrix .scope-card h3 {
+  font-size: clamp(17px, 1.35vw, 22px) !important;
+  line-height: 1.25;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.activities .scope-matrix .scope-card h3 br {
+  display: none;
+}
+
+.activities .scope-matrix .scope-card p {
+  text-align: center;
+}
+/* =====================================================================
+   SCOPE CARDS: UNIFORM SPACING BETWEEN ICON, HEADING, AND PARAGRAPH
+   ===================================================================== */
+.activities .scope-matrix .scope-card {
+  justify-content: flex-start;
+  align-items: center;
+  text-align: center;
+  padding: 36px 24px 32px;
+}
+
+.activities .scope-matrix .scope-card .scope-card-head {
+  margin-bottom: 24px;
+}
+
+.activities .scope-matrix .scope-card h3 {
+  font-size: clamp(17px, 1.35vw, 22px) !important;
+  line-height: 1.25;
+  white-space: nowrap;
+  text-align: center;
+  margin: 0 0 14px !important;
+}
+
+.activities .scope-matrix .scope-card h3 br {
+  display: none;
+}
+
+.activities .scope-matrix .scope-card p {
+  text-align: center;
+  line-height: 1.75;
+  margin: 0 !important;
+}
+/* =====================================================================
+   PRINCIPLES CARDS (#approach): FULL GOLD BORDER
+   ===================================================================== */
+.principles .principles-grid {
+  gap: clamp(16px, 2.2vw, 28px);
+}
+
+.principles .principle {
+  background: rgba(17, 16, 14, 0.7);
+  border: 1px solid rgba(190, 161, 107, 0.35);
+  border-top: 2px solid var(--gold);
+  padding: 36px 24px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition:
+    border-color 0.3s ease,
+    background 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+.principles .principle:hover {
+  border-color: var(--gold);
+  background: rgba(25, 23, 20, 0.95);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.28), 0 0 22px rgba(190, 161, 107, 0.1);
+  transform: translateY(-4px);
+}
+
+.principles .principle h3 {
+  font-size: clamp(20px, 1.8vw, 26px) !important;
+  margin: 0 0 14px !important;
+  text-align: center;
+}
+
+.principles .principle p {
+  text-align: center;
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* =====================================================================
+   1. INVERTED HEADING COLORS (GOLD FIRST -> WHITE SECOND)
+   Targets every h1 / h2 that contains an <em> tag
+   ===================================================================== */
+h1:has(em),
+h2:has(em),
+.section-heading h2:has(em),
+.activities-sidebar h2:has(em),
+.principles-heading h2:has(em),
+.contact-header h2:has(em),
+.split-image h2:has(em),
+.policy-hero h1:has(em) {
+  color: var(--gold-light) !important;
+}
+
+h1 em,
+h2 em,
+.section-heading h2 em,
+.activities-sidebar h2 em,
+.principles-heading h2 em,
+.contact-header h2 em,
+.split-image h2 em,
+.policy-hero h1 em {
+  color: var(--bone) !important;
+}
+
+/* =====================================================================
+   2. OUR FOCUS SECTION: 2-COLUMN x 2-ROW DESKTOP GRID
+   ===================================================================== */
+.activities .scope-matrix {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: clamp(20px, 2.4vw, 32px);
+}
+
+/* Reset the old 4-column staggered offsets and give uniform card sizing */
+.activities .scope-matrix .scope-card,
+.activities .scope-matrix .scope-card:nth-child(n) {
+  margin-top: 0;
+  min-height: 290px;
+  padding: 44px clamp(28px, 3vw, 48px);
+  justify-content: center;
+}
+
+@media (max-width: 650px) {
+  .activities .scope-matrix {
+    grid-template-columns: 1fr;
+  }
+  .activities .scope-matrix .scope-card,
+  .activities .scope-matrix .scope-card:nth-child(n) {
+    min-height: auto;
+    padding: 32px 20px;
+  }
+}
+
+/* =====================================================================
+   3. OUR APPROACH CARDS: MATCH OUR FOCUS CARD HEADINGS & SPACING
+   ===================================================================== */
+.principles .principle {
+  justify-content: flex-start;
+  padding: 36px 24px 32px;
+}
+
+.principles .principle .principle-icon {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 24px;
+}
+
+.principles .principle h3 {
+  font-size: clamp(17px, 1.35vw, 22px) !important;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: 0;
+  white-space: nowrap;
+  text-align: center;
+  text-transform: uppercase;
+  margin: 0 0 14px !important;
+}
+
+.principles .principle p {
+  text-align: center;
+  line-height: 1.75;
+  margin: 0 !important;
+}
+
+@media (max-width: 720px) {
+  .principles .principle h3 {
+    font-size: clamp(18px, 5vw, 22px) !important;
+  }
+}
+/* =====================================================================
+   HEADINGS WITHOUT <em>: GOLD
+   ===================================================================== */
+h1:not(:has(em)),
+h2:not(:has(em)) {
+  color: var(--gold-light) !important;
+}
+/* =====================================================================
+   ORIGIN BANNER: SYMMETRICAL TOP & BOTTOM PADDING + VERTICAL CENTERING
+   ===================================================================== */
+.section.origin-banner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: clamp(96px, 10vw, 160px) !important;
+  padding-bottom: clamp(96px, 10vw, 160px) !important;
+}
+
+.section.origin-banner .origin-banner__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.section.origin-banner .section-heading {
+  margin-bottom: 24px !important;
+}
+
+.section.origin-banner .origin-banner__text--single {
+  margin-bottom: 0 !important;
+}
+/* =====================================================================
+   ACTIVE NAVBAR LINK HIGHLIGHT (SCROLL SPY)
+   ===================================================================== */
+.mast .nav a {
+  position: relative;
+  padding-bottom: 6px;
+}
+
+.mast .nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: var(--gold-light);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.25s ease;
+}
+
+.mast .nav a.is-active {
+  color: var(--gold-light) !important;
+}
+
+.mast .nav a.is-active::after {
+  transform: scaleX(1);
+}
+
+/* Also highlight the Contact button when scrolled to #contact */
+.mast .top-contact.is-active {
+  background: rgba(190, 161, 107, 0.16);
+  border-color: var(--gold-light);
+  color: var(--bone);
+}
+
+@media (max-width: 720px) {
+  .mast .nav a {
+    padding-bottom: 13px;
+  }
+
+  .mast .nav a::after {
+    display: none;
+  }
+}
+/* =====================================================================
+   LEGAL / POLICY PAGES: NORMAL CASE HEADINGS (NO ALL-CAPS)
+   ===================================================================== */
+.policy-hero h1,
+.policy-hero h1 em,
+.policy-copy h2,
+.legal-hero h1,
+.legal-text h2,
+.cookie-settings-controls h2 {
+  text-transform: none !important;
+}
+/* =====================================================================
+   LEGAL PAGES: EXACT HEADING & PARAGRAPH INDENTATION + SENTENCE CASE
+   ===================================================================== */
+.policy-hero h1,
+.policy-hero h1 em,
+.policy-copy h2,
+.legal-hero h1,
+.legal-text h2,
+.cookie-settings-controls h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  text-transform: none !important;
+}
+
+.policy-copy h2.has-num {
+  display: grid;
+  grid-template-columns: var(--num-col, auto) minmax(0, 1fr);
+  align-items: baseline;
+  column-gap: 0.35em;
+}
+
+.policy-copy h2.has-num .sec-num {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+/* Indent paragraphs, lists, and sub-items to match the exact start of the heading text */
+.policy-copy article[data-indent] > p,
+.policy-copy article[data-indent] > ul,
+.policy-copy article[data-indent] > ol {
+  padding-left: var(--indent-px, 0px);
+  width: 100%;
+  box-sizing: border-box;
+}
+/* =====================================================================
+   PERSPECTIVE BAND: BREAK AFTER "QUIET IN APPROACH." ONTO A NEW LINE
+   ===================================================================== */
+.split-image h2 {
+  white-space: normal !important;
+  line-height: 1.15;
+}
+
+.split-image h2 br {
+  display: inline !important;
+}
+
+.split-image h2 em {
+  display: block !important;
+}
+/* =====================================================================
+   ORIGIN BANNER: BREAK AFTER "DIFFERENT FIELDS." ONTO A NEW LINE
+   ===================================================================== */
+.section.origin-banner .section-heading h2 {
+  white-space: normal !important;
+  line-height: 1.15;
+}
+
+.section.origin-banner .section-heading h2 br {
+  display: inline !important;
+}
+
+.section.origin-banner .section-heading h2 em {
+  display: block !important;
+}
+/* =====================================================================
+   OUR APPROACH: BREAK AFTER "BUILT ON JUDGEMENT." ONTO A NEW LINE
+   ===================================================================== */
+.principles-heading h2 {
+  white-space: normal !important;
+  line-height: 1.15;
+}
+
+.principles-heading h2 br {
+  display: inline !important;
+}
+
+.principles-heading h2 em {
+  display: block !important;
+}
+/* =====================================================================
+   POLICY PAGES: EXACT PIXEL ALIGNMENT AFTER NUMBERING + SENTENCE CASE
+   ===================================================================== */
+.policy-hero h1,
+.policy-hero h1 em,
+.policy-copy h2,
+.legal-hero h1,
+.legal-text h2,
+.cookie-settings-controls h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  text-transform: none !important;
+}
+
+.policy-copy article[data-exact-indent] > p,
+.policy-copy article[data-exact-indent] > ul,
+.policy-copy article[data-exact-indent] > ol {
+  padding-left: var(--exact-indent) !important;
+  box-sizing: border-box !important;
+}
+
+/* =====================================================================
+   POLICY PAGES: JUSTIFY PARAGRAPH TEXT
+   ===================================================================== */
+.policy-copy article p {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: none;
+}
+
+/* Keep the cookie control status left-aligned */
+.cookie-settings-controls p {
+  text-align: left;
+}
+/* =====================================================================
+   POLICY PAGES: EXACT PROPORTIONAL LEFT PADDING FOR NUMBERED SECTIONS (-8%)
+   ===================================================================== */
+
+/* Single-digit sections (1. through 9.) */
+.policy-copy article:nth-child(n + 2) p,
+.policy-copy article:nth-child(n + 2) ul,
+.policy-copy article:nth-child(n + 2) ol {
+  padding-left: calc(var(--section-heading-size) * 0.986) !important;
+  box-sizing: border-box !important;
+}
+
+/* Double-digit sections (10. onward) */
+.policy-copy article:nth-child(n + 11) p,
+.policy-copy article:nth-child(n + 11) ul,
+.policy-copy article:nth-child(n + 11) ol {
+  padding-left: calc(var(--section-heading-size) * 1.526) !important;
+}
+
+@media (max-width: 640px) {
+  .policy-copy article:nth-child(n + 2) p,
+  .policy-copy article:nth-child(n + 2) ul,
+  .policy-copy article:nth-child(n + 2) ol {
+    padding-left: clamp(25px, 8vw, 38px) !important;
+  }
+
+  .policy-copy article:nth-child(n + 11) p,
+  .policy-copy article:nth-child(n + 11) ul,
+  .policy-copy article:nth-child(n + 11) ol {
+    padding-left: clamp(38px, 12.2vw, 56px) !important;
+  }
+}
+/* =====================================================================
+   FOOTER: REMOVE DUPLICATE PSEUDO-ELEMENT & MATCH LINK SIZE
+   ===================================================================== */
+.footer-links {
+  display: flex;
+  align-items: center;
+}
+
+.footer-links a,
+.footer-links a[href$="#top"] {
+  font-size: 11px !important;
+  letter-spacing: 0.16em !important;
+  line-height: 1 !important;
+  display: inline-flex;
+  align-items: center;
+}
+
+.footer-links a[href="#top"]::before,
+.footer-links a[href="#top"]::after,
+.footer-links a[href$="#top"]::before,
+.footer-links a[href$="#top"]::after {
+  content: none !important;
+  display: none !important;
+}
+/* =====================================================================
+   PERSPECTIVE BAND (.split-image): REDUCE HEIGHT BY 40%
+   ===================================================================== */
+.split-image {
+  min-height: clamp(270px, 36vh, 390px) !important;
+  padding-top: clamp(48px, 6vw, 84px) !important;
+  padding-bottom: clamp(48px, 6vw, 84px) !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.split-image .split-image-inner {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  min-height: 0 !important;
+}
+/* =====================================================================
+   POLICY PAGES: BLACK & WHITE HERO BACKGROUND IMAGES
+   ===================================================================== */
+.policy-hero .hero-art,
+.legal-hero .hero-art {
+  filter: grayscale(100%) !important;
+  -webkit-filter: grayscale(100%) !important;
+}
+/* =====================================================================
+   #COMPANY SECTION: IMAGE ON LEFT, LEFT-ALIGNED CONTENT ON RIGHT
+   ===================================================================== */
+#company .company-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+
+#company .media--company {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+#company .split-copy {
+  grid-column: 2;
+  grid-row: 1;
+  text-align: left !important;
+  align-items: flex-start !important;
+}
+
+#company .split-copy .label,
+#company .split-copy .label-line {
+  justify-content: flex-start !important;
+  text-align: left !important;
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+
+#company .split-copy h2,
+#company .company-side,
+#company .company-side p {
+  text-align: left !important;
+  margin-left: 0 !important;
+}
+
+@media (max-width: 900px) {
+  #company .company-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #company .media--company,
+  #company .split-copy {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
+/* =====================================================================
+   #COMPANY SECTION: TIGHTER GAP & WIDER TEXT COLUMN
+   ===================================================================== */
+#company .company-grid {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  column-gap: clamp(24px, 3vw, 44px) !important;
+  row-gap: 32px !important;
+  align-items: center !important;
+}
+
+#company .media--company {
+  grid-column: 1;
+  grid-row: 1;
+  width: 100%;
+  margin: 0 !important;
+}
+
+#company .split-copy {
+  grid-column: 2;
+  grid-row: 1;
+  width: 100% !important;
+  max-width: none !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+  text-align: left !important;
+  align-items: flex-start !important;
+}
+
+#company .split-copy .label,
+#company .split-copy .label-line {
+  justify-content: flex-start !important;
+  text-align: left !important;
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+
+#company .split-copy h2,
+#company .company-side,
+#company .company-side p {
+  width: 100% !important;
+  max-width: none !important;
+  text-align: left !important;
+  margin-left: 0 !important;
+}
+
+@media (max-width: 900px) {
+  #company .company-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  #company .media--company,
+  #company .split-copy {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
+/* =====================================================================
+   #GOVERNANCE SECTION: EQUAL 48% / 48% SPLIT WITH 4% CENTER GAP
+   ===================================================================== */
+#governance .governance-grid {
+  display: grid !important;
+  grid-template-columns: 48% 48% !important;
+  justify-content: space-between !important;
+  column-gap: 4% !important;
+  row-gap: 32px !important;
+  align-items: center !important;
+  width: 100% !important;
+}
+
+#governance .split-copy {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  padding-right: 0 !important;
+  margin-left: 0 !important;
+  text-align: left !important;
+  align-items: flex-start !important;
+}
+
+#governance .section-heading {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 0 clamp(20px, 2.4vw, 32px) 0 !important;
+  text-align: left !important;
+  align-items: flex-start !important;
+}
+
+#governance .section-heading .label,
+#governance .section-heading .label-line {
+  justify-content: flex-start !important;
+  text-align: left !important;
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+
+#governance .section-heading h2,
+#governance .governance-copy,
+#governance .governance-copy p,
+#governance .notice {
+  width: 100% !important;
+  max-width: 100% !important;
+  text-align: left !important;
+  margin-left: 0 !important;
+}
+
+#governance .media--governance {
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+}
+
+@media (max-width: 900px) {
+  #governance .governance-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  #governance .split-copy,
+  #governance .media--governance {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
+/* =====================================================================
+   #GOVERNANCE HEADING: ALLOW WRAPPING & FORCE WHITE <em> TO NEW LINE
+   ===================================================================== */
+#governance .section-heading h2 {
+  white-space: normal !important;
+  overflow-wrap: break-word;
+}
+
+#governance .section-heading h2 br {
+  display: inline !important;
+}
+
+#governance .section-heading h2 em {
+  display: block !important;
+  margin-top: 0.1em;
+}
+/* =====================================================================
+   FOOTER: REFINED EDITORIAL STYLING FOR ADDRESS LINE (NO LAYOUT SHIFT)
+   ===================================================================== */
+.footer-address {
+  font-style: normal !important;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 6px 0;
+  font-family: inherit;
+  font-size: 11px !important;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.58);
+}
+
+.footer-address .footer-sep {
+  color: rgba(200, 169, 110, 0.45);
+  user-select: none;
+}
+
+.footer-address a {
+  color: rgba(212, 184, 134, 0.85);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-address a:hover {
+  color: #ffffff;
+}
+
+@media (max-width: 640px) {
+  .footer-address {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+
+  .footer-address .footer-sep {
+    display: none;
+  }
+}
+
+/* Match policy hero title typography to the index hero. */
+.policy-hero h1,
+.policy-hero h1 em {
+  font-family: var(--serif) !important;
+  font-size: var(--section-heading-size) !important;
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  text-transform: uppercase !important;
+}
+
+@media (max-width: 640px) {
+  .policy-hero h1,
+  .policy-hero h1 em {
+    font-size: clamp(1.8rem, 8.4vw, 2.4rem) !important;
+  }
+}
+
+.mast {
+  align-items: center;
+  padding-block: 4px;
+}
+
+.mast .brand > img {
+  width: 192.4px;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  filter: none;
+  mix-blend-mode: normal;
+}
+
+.mast .brand {
+  transform: translateX(-10px);
+}
+
+.footer-brand img {
+  width: 95px;
+  height: auto;
+  filter: none;
+  mix-blend-mode: normal;
+}
+
+@media (max-width: 720px) {
+  .mast {
+    padding-block: 3px;
+  }
+
+  .mast .brand {
+    width: auto;
+  }
+
+  .mast .brand > img {
+    width: 166.4px;
+  }
+}
+
+#company .company-heading {
+  color: var(--gold-light) !important;
+  font-family: var(--serif) !important;
+  font-size: var(--section-heading-size) !important;
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.footer-links a.is-active {
+  color: var(--gold-light) !important;
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-underline-offset: 7px;
+}
+
+#scope .activities-sidebar > .small {
+  max-width: 1100px;
+}
+
+.policy-hero h1,
+.policy-hero h1 em,
+.policy-content h1,
+.policy-content h2,
+.policy-content h3,
+.policy-content h4,
+.policy-content h5,
+.policy-content h6,
+.legal-hero h1,
+.legal-text h1,
+.legal-text h2,
+.legal-text h3,
+.legal-text h4,
+.legal-text h5,
+.legal-text h6,
+.cookie-settings-controls h2 {
+  font-family: "Cormorant SC", Georgia, serif !important;
+  text-transform: none !important;
+  text-transform: uppercase;
+}
+
+#scope .activities-sidebar .label,
+#scope .activities-sidebar h2,
+#scope .scope-card h3,
+#approach .principles-heading .label,
+#approach .principles-heading h2,
+#approach .principle h3 {
+  text-transform: none !important;
+}
+
+/* Index focus and approach typography */
+#scope .activities-sidebar h2,
+#approach .principles-heading h2 {
+  font-size: var(--section-heading-size) !important;
+  text-transform: uppercase !important;
+}
+
+#scope .activities-sidebar .label,
+#scope .scope-card h3,
+#approach .principles-heading .label,
+#approach .principle h3 {
+  font-size: 22px !important;
+  text-transform: none !important;
+}
+
+#scope .activities-sidebar .label,
+#approach .principles-heading .label {
+  font-size: 11px !important;
+  text-transform: uppercase !important;
+}
+
+@media (max-width: 640px) {
+  #scope .activities-sidebar h2,
+  #approach .principles-heading h2 {
+    font-size: clamp(1.8rem, 8.4vw, 2.4rem) !important;
+  }
+}
+
+@media (max-width: 1050px) {
+  #approach .principles-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.policy-hero h1,
+.policy-hero h1 em,
+.policy-content h1,
+.policy-content h2,
+.policy-content h3,
+.policy-content h4,
+.policy-content h5,
+.policy-content h6,
+.legal-hero h1,
+.legal-text h1,
+.legal-text h2,
+.legal-text h3,
+.legal-text h4,
+.legal-text h5,
+.legal-text h6,
+.cookie-settings-controls h2 {
+  text-transform: uppercase !important;
+}
+
+.policy-hero .body,
+.policy-copy article p,
+.policy-copy article li,
+.policy-copy article p:has(strong:first-child) {
+  text-align: justify !important;
+  text-justify: inter-word;
+  hyphens: none;
+}
+
+/* Tablet and compact laptop policy-page layout */
+@media (max-width: 1366px) {
+  :root {
+    --page-gutter: clamp(40px, 4.5vw, 56px);
+  }
+
+  .policy-hero,
+  .policy-hero .hero-wrap {
+    min-height: max(620px, 100svh);
+  }
+
+  .policy-hero .hero-copy {
+    max-width: 760px;
+    padding-top: clamp(140px, 18vh, 190px);
+    padding-bottom: clamp(80px, 10vh, 120px);
+  }
+
+  .policy-hero h1 {
+    max-width: 100%;
+    font-size: clamp(48px, 5.8vw, 78px) !important;
+    line-height: 1.02;
+    white-space: normal;
+  }
+
+  .policy-hero .hero-copy .body {
+    max-width: 680px;
+  }
+
+  .policy-content {
+    padding-top: clamp(72px, 8vw, 110px);
+    padding-bottom: clamp(72px, 8vw, 110px);
+  }
+
+  .policy-content .wrap {
+    width: calc(100% - var(--page-gutter) - var(--page-gutter));
+  }
+
+  .policy-copy h2 {
+    font-size: clamp(32px, 3.2vw, 42px) !important;
+  }
+
+  .policy-copy p,
+  .policy-copy li {
+    font-size: clamp(15px, 1.35vw, 17px);
+    line-height: 1.75;
+  }
+
+  .policy-copy article:nth-child(n + 2) p,
+  .policy-copy article:nth-child(n + 2) ul,
+  .policy-copy article:nth-child(n + 2) ol {
+    padding-left: clamp(36px, 4vw, 48px) !important;
+  }
+
+  .policy-copy article:nth-child(n + 11) p,
+  .policy-copy article:nth-child(n + 11) ul,
+  .policy-copy article:nth-child(n + 11) ol {
+    padding-left: clamp(52px, 5.5vw, 68px) !important;
+  }
+}
+
+@media (min-width: 721px) and (max-width: 1050px) {
+  :root {
+    --page-gutter: clamp(36px, 5vw, 48px);
+  }
+
+  .policy-mast {
+    align-items: center;
+  }
+
+  .policy-mast .brand,
+  .policy-mast .brand > img {
+    width: 188.5px;
+  }
+
+  .policy-mast .top-contact {
+    padding: 17px 19px;
+  }
+
+  .policy-hero .hero-copy {
+    padding-top: clamp(150px, 18vh, 180px);
+  }
+
+  .policy-hero h1 {
+    font-size: clamp(44px, 7vw, 68px) !important;
+  }
+
+  .policy-copy article + article {
+    margin-top: 48px;
+    padding-top: 34px;
+  }
+}
+
+@media (max-width: 720px) {
+  :root {
+    --page-gutter: 26px;
+  }
+
+  .policy-mast {
+    align-items: center;
+  }
+
+  .policy-mast .brand,
+  .policy-mast .brand > img {
+    width: 145.6px;
+  }
+
+  .policy-mast .top-contact {
+    padding: 14px 12px;
+    font-size: 9px;
+  }
+
+  .policy-hero,
+  .policy-hero .hero-wrap {
+    min-height: 580px;
+  }
+
+  .policy-hero .hero-copy {
+    padding: 120px 0 90px;
+  }
+
+  .policy-hero h1 {
+    margin: 28px 0 38px;
+    font-size: clamp(42px, 12vw, 58px) !important;
+  }
+
+  .policy-hero .hero-copy .body {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .policy-copy h2 {
+    font-size: clamp(28px, 8vw, 36px) !important;
+  }
+
+  .policy-copy p,
+  .policy-copy li {
+    font-size: 15px;
+    line-height: 1.72;
+  }
+
+  .policy-copy article + article {
+    margin-top: 40px;
+    padding-top: 30px;
+  }
+}
+
+@media (max-width: 1050px) {
+  .mast {
+    position: absolute;
+  }
+
+  .mast-right {
+    display: flex;
+  }
+
+  .js .menu-toggle {
+    display: flex;
+  }
+
+  .menu-toggle {
+    width: 44px;
+    height: 44px;
+    margin-left: auto;
+    padding: 11px 9px;
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--gold-light);
+    cursor: pointer;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+  }
+
+  .menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 1px;
+    background: currentColor;
+    transition: transform .2s, opacity .2s;
+  }
+
+  .menu-toggle[aria-expanded="true"] span:first-child {
+    transform: translateY(6px) rotate(45deg);
+  }
+
+  .menu-toggle[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-toggle[aria-expanded="true"] span:last-child {
+    transform: translateY(-6px) rotate(-45deg);
+  }
+
+  .js .mast-menu {
+    display: none;
+  }
+
+  .js .mast-menu.is-open {
+    display: flex;
+  }
+
+  .mast-menu {
+    position: absolute;
+    top: 100%;
+    right: var(--page-gutter);
+    left: var(--page-gutter);
+    z-index: 20;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+    padding: 20px 22px 24px;
+    border: 1px solid var(--line);
+    border-top: 0;
+    background: rgba(11, 11, 10, .98);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+  }
+
+  .mast .nav {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .mast .nav a {
+    width: 100%;
+    padding: 13px 0;
+    border-bottom: 1px solid rgba(190, 161, 107, .18);
+  }
+
+  .mast .top-contact {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
