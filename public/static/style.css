@@ -322,63 +322,6 @@ section[id] {
   }
 }
 
-/* Initial page loading state */
-.loading-screen {
-  position: fixed;
-  inset: 0;
-  z-index: 3000;
-  display: grid;
-  place-items: center;
-  background:
-    radial-gradient(ellipse at center, rgba(190, 161, 107, .08), transparent 42%),
-    var(--coal);
-  color: var(--bone);
-  opacity: 0;
-  visibility: hidden;
-  transition: opacity .45s ease, visibility .45s ease;
-}
-
-.js:not(.is-loaded) .loading-screen {
-  opacity: 1;
-  visibility: visible;
-}
-
-.js:not(.is-loaded) body {
-  overflow: hidden;
-}
-
-.js.is-loaded .loading-screen {
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-}
-
-.loading-screen__content {
-  display: grid;
-  justify-items: center;
-  gap: 14px;
-  text-align: center;
-}
-
-.loading-screen__logo {
-  width: clamp(120px, 18vw, 180px);
-  height: auto;
-  object-fit: contain;
-}
-
-.loading-screen__name {
-  color: var(--gold-light);
-  font: 500 18px/1 var(--serif);
-  letter-spacing: .2em;
-}
-
-.loading-screen__message {
-  color: var(--muted);
-  font: 400 10px/1.5 var(--sans);
-  letter-spacing: .16em;
-  text-transform: uppercase;
-}
-
 /* First-visit cookie choice */
 .cookie-consent[hidden] {
   display: none !important;
@@ -478,7 +421,6 @@ section[id] {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .loading-screen,
   .cookie-consent__button {
     transition: none;
   }
@@ -2676,13 +2618,19 @@ h2:not(:has(em)) {
   margin-right: auto !important;
 }
 
-#governance .section-heading h2,
+#governance .section-heading h2 {
+  width: 100% !important;
+  max-width: 100% !important;
+  text-align: left !important;
+  margin-left: 0 !important;
+}
+
 #governance .governance-copy,
 #governance .governance-copy p,
 #governance .notice {
   width: 100% !important;
   max-width: 100% !important;
-  text-align: left !important;
+  text-align: justify !important;
   margin-left: 0 !important;
 }
 
@@ -2902,6 +2850,12 @@ h2:not(:has(em)) {
   #scope .activities-sidebar h2,
   #approach .principles-heading h2 {
     font-size: clamp(1.8rem, 8.4vw, 2.4rem) !important;
+  }
+}
+
+@media (max-width: 1050px) {
+  #approach .principles-grid {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
